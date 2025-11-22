@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  margin-bottom: 15px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.section h3 {
+  margin: 15px 0 10px 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* สินค้า */
+.card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.card:hover {
+  border-color: #667eea;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.card h3 {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.card .category {
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 5px;
+}
+
+.card .price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #28a745;
+  margin-bottom: 8px;
+}
+
+.card button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  width: 100%;
+}
+
+.card button:hover {
+  background: #764ba2;
+}
+
+/* ตะกร้า */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  background: #f9f9f9;
+}
+
+.item-info strong {
+  font-size: 0.9rem;
+}
+
+.item-info p {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 2px 0;
+}
+
+.item-controls {
+  display: flex;
+  gap: 5px;
+}
+
+.item-controls button {
+  background: #667eea;
+  color: white;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.item-controls button:hover {
+  background: #764ba2;
+}
+
+.item-controls .btn-delete {
+  background: #dc3545;
+}
+
+.item-controls .btn-delete:hover {
+  background: #c82333;
+}
+
+.item-controls span {
+  min-width: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.total {
+  border-top: 2px solid #667eea;
+  padding-top: 10px;
+  margin-top: 10px;
+  text-align: right;
+  font-size: 1.1rem;
+  color: #28a745;
+}
+
+.empty {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+/* ส่วนลด */
+.campaign-card {
+  border: 2px solid #ffc107;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: #fffbf0;
+}
+
+.campaign-card:hover {
+  border-color: #ff9800;
+}
+
+.campaign-card.selected {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.campaign-card strong {
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.campaign-card p {
+  font-size: 0.8rem;
+}
+
+/* Points */
+.points {
+  margin: 15px 0;
+  padding: 10px;
+  background: #f0f4ff;
+  border-radius: 6px;
+}
+
+.points label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.points input {
+  width: 80px;
+  padding: 4px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.btn-calculate {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-calculate:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* RESULT */
+.result {
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8eef7 100%);
+  border: 2px solid #667eea;
+}
+
+.result-box {
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+}
+
+.result-row {
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.result-row.discount {
+  color: #e17055;
+}
+
+.result-row.final {
+  border-top: 2px solid #667eea !important;
+  font-size: 1.2rem;
+  color: #28a745;
+  margin-top: 10px;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 1.2rem;
+}
+
+.campaigns-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px;
+}
