@@ -33,7 +33,6 @@ Database: Mysql
 
 
 Quick overview
---------------
 - Backend: `backend/` (Flask) — runs on http://localhost:5000 by default  
 - Frontend: `frontend/` (Create React App) — runs on http://localhost:3000 by default  
 - Database: `database/` (optional SQL or seed files)
@@ -46,14 +45,14 @@ database/: stockdiscount.sql
 
 วิธีRun
 Setup (clone repo)
-------------------
+
 ```
 git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
 cd YOUR_REPO
 ```
 
 Create .env files
------------------
+
 - Backend:
 ```
 cp backend/.env.example backend/.env
@@ -61,7 +60,7 @@ cp backend/.env.example backend/.env
 ```
 
 Install & run backend
----------------------
+
 ```
 cd backend
 python -m venv .venv
@@ -76,7 +75,7 @@ python app.py
 ตรวจสอบ: http://localhost:5000/api/products
 
 Install & run frontend
------------------------
+
 ```
 cd ../frontend
 npm install
@@ -86,15 +85,15 @@ npm start
 ตรวจสอบ: http://localhost:3000
 
 Database (optional)
--------------------
+
 - ถ้ามีไฟล์ SQL ใน `database/`:
 ```
 # ตัวอย่าง (MySQL)
 mysql -u root -p < database/stockdiscount.sql
 ```
 
-Smoke test (เร็ว ๆ)
---------------------
+Test (เร็ว ๆ)
+
 1. รัน backend แล้วเรียก:
    `curl http://localhost:5000/api/products`
 2. รัน frontend แล้วเปิด http://localhost:3000 และกด Calculate
